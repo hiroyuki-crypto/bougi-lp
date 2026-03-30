@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>画像選択｜被害写真・施工写真の候補</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { font-family: sans-serif; padding: 24px; max-width: 1200px; margin: 0 auto; }
+    h1 { font-size: 1.25rem; margin-bottom: 8px; }
+    h2 { font-size: 1rem; color: #666; margin: 32px 0 16px; border-bottom: 1px solid #ddd; padding-bottom: 8px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 24px; }
+    .card { border: 2px solid #eee; border-radius: 8px; overflow: hidden; }
+    .card img { width: 100%; display: block; }
+    .card figcaption { padding: 12px; font-size: 0.875rem; color: #333; }
+    .card.selected { border-color: #e67e22; }
+    p.note { font-size: 0.8rem; color: #888; margin-top: 24px; }
+  </style>
+</head>
+<body>
+  <h1>画像候補の比較</h1>
+  <p>実例に近いリアルな写真を参考に生成しました。LPで使用する画像を選んでください。</p>
+
+  <h2>被害写真（シロアリ被害）</h2>
+  <div class="grid">
+    <figure class="card">
+      <img src="images/termite-damage-real-01.jpg" alt="土台の被害">
+      <figcaption><strong>01</strong> 土台・表面は残り内部が空洞化。蟻道も確認できる床下の実例風。</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="images/termite-damage-real-02.jpg" alt="根太の被害">
+      <figcaption><strong>02</strong> 根太がスカスカに。ドライバーが簡単に刺さるほど侵食。床下の実例風。</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="images/termite-damage-pillar.jpg" alt="従来の柱の被害">
+      <figcaption><strong>旧</strong> 従来使用していた柱の被害写真（比較用）</figcaption>
+    </figure>
+  </div>
+
+  <h2>施工写真（床下でのホウ酸処理）</h2>
+  <div class="grid">
+    <figure class="card">
+      <img src="images/treatment-real-01.jpg" alt="狭い床下での施工">
+      <figcaption><strong>01</strong> 高さ約40cmの狭い床下。這って作業する実態に近い風景。</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="images/treatment-real-02.jpg" alt="狭い床下の低角度">
+      <figcaption><strong>02</strong> 低角度から見た狭い床下。天井高40cmの圧迫感。</figcaption>
+    </figure>
+    <figure class="card">
+      <img src="images/boric-acid-treatment.jpg" alt="従来の施工写真">
+      <figcaption><strong>旧</strong> 従来使用していた施工写真（比較用）</figcaption>
+    </figure>
+  </div>
+
+  <p class="note">※ 現在LPには「被害01」「施工01」を使用しています。別の画像に差し替えたい場合はお知らせください。</p>
+</body>
+</html>
